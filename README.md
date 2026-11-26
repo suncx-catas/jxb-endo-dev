@@ -1,2 +1,42 @@
-# jxb-endo-dev
-Coconut Research Platform - CRI-CATAS
+English | [中文](README_CN.md)
+
+# Multi-Omics Dissection of the Liquid-to-Solid Developmental Transition in Coconut Endosperm
+
+**Authors:** Chengxu Sun, Hongxing Cao*  
+**Affiliation:** Coconut Research Institute, Chinese Academy of Tropical Agricultural Sciences (CRI-CATAS), Wenchang, Hainan, China  
+**Target Journal:** *Journal of Experimental Botany* (JXB)  
+**Version:** V06 (2026-06-21) | Core ID: `COCONUT_ENDO_DEV_001`
+
+## Highlights
+
+- **Time-Series Multi-Omics:** Integrates transcriptomics (20,536 expressed genes), TMT proteomics (7,550 proteins), and metabolomics across early (liquid), mid (transition), and late (solid) endosperm stages in CK, W6, and W5.
+- **Transcriptional Streamlining:** Mid-stage upregulated genes decrease from 4,400 (CK) to 3,111 (W6) and 1,104 (W5), pruning defense pathways while retaining cell wall biogenesis and starch/sucrose metabolism.
+- **Translational Control Layer:** Between phenotypically similar dwarfs W5 and W6, proteomic divergence (4,695 DEPs) exceeds transcriptomic divergence (2,183 DEGs) by >2-fold—and by 6.2-fold for upregulated features (2,602 DEPs vs. 418 DEGs).
+- **Metabolic Priority Reversal:** 8 of 12 major metabolite classes reverse accumulation polarity between liquid coconut water and solid kernel, co-localizing with selection signatures in the Chr5 Coconut Domestication Interval (CDI: 16.2–22.1 Mb).
+
+## Abstract
+
+Coconut (*Cocos nucifera* L.) produces one of the largest endosperms in the plant kingdom, undergoing a remarkable developmental transition from a nutrient-rich liquid ("coconut water") to a solid oil-storing kernel ("coconut meat"). We present an integrated transcriptomic, proteomic, and metabolomic time-series analysis across three developmental stages (early, mid, late) in three cultivars spanning wild-type (CK) and domesticated dwarf varieties (W6, W5). Transcriptome profiling of 20,536 genes revealed progressive transcriptional streamlining during domestication (4,400 → 3,111 → 1,104 mid-stage upregulated genes), with domesticated dwarfs selectively upregulating cell wall biosynthesis and starch/sucrose metabolism while suppressing defense pathways. Proteomic profiling of 7,550 proteins revealed a 2.2-fold transcript–protein decoupling between W5 and W6 (2,183 DEGs vs. 4,695 DEPs; 6.2-fold for upregulated features). Metabolomic profiling confirmed that 8 of 12 major compound classes reversed accumulation patterns during solidification, establishing coconut as a tractable model for extreme endosperm developmental plasticity.
+
+## Contents
+
+| Path | Description |
+|:-----|:------------|
+| `JXB_endo_dev_V06.md` | Full manuscript (V06) |
+| `figures/Fig1_transcriptional_dynamics.{pdf,png}` | Figure 1: Transcriptional dynamics and streamlining |
+| `figures/Fig2_transcript_protein_decoupling.{pdf,png}` | Figure 2: Transcript–protein decoupling between W5 and W6 |
+| `figures/Fig3_metabolic_reversal.{pdf,png}` | Figure 3: Metabolomic reversal across liquid-to-solid phases |
+| `figures/Fig4_developmental_model.{pdf,png}` | Figure 4: Integrated developmental model of endosperm solidification |
+
+## Related Repositories (CRI-CATAS Coconut Research Platform)
+
+- [`bmc-endosperm`](https://github.com/suncx-catas/bmc-endosperm) — Transcriptional streamlining and post-transcriptional uncoupling (*BMC Plant Biology*)
+- [`fc05-endosperm-atlas`](https://github.com/suncx-catas/fc05-endosperm-atlas) — Multi-tissue metabolome atlas of coconut endosperm
+- [`pbj-abc1k7`](https://github.com/suncx-catas/pbj-abc1k7) — Multi-omics evidence linking *ABC1K7* to defense release and carbon reallocation
+- [`icp-24snp`](https://github.com/suncx-catas/icp-24snp) — 24-SNP panel for industrial variety authentication
+- [`hr01-breeding`](https://github.com/suncx-catas/hr01-breeding) — Forward–reverse framework for empirical breeding indicator simplification
+- [`ptm-align`](https://github.com/suncx-catas/ptm-align) — Cross-species meristem functional alignment framework
+
+## License
+
+MIT License
