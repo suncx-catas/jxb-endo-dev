@@ -7,6 +7,8 @@ English | [中文](README_CN.md)
 **Target Journal:** *Journal of Experimental Botany* (JXB)  
 **Version:** V06 (2026-06-21) | Core ID: `COCONUT_ENDO_DEV_001`
 
+> ⚠️ **Coordinate under verification — ABC1K7 locus:** The Chr5 ~20 Mb coordinate cited here is under verification and should not be cited as settled. A candidate locus at Chr5 ~44.4 Mb (COCNU_11G011440) is being checked; no conclusion has been reached.
+
 ## Highlights
 
 - **Time-Series Multi-Omics:** Integrates transcriptomics (20,536 expressed genes), TMT proteomics (7,550 proteins), and metabolomics across early (liquid), mid (transition), and late (solid) endosperm stages in CK, W6, and W5.
