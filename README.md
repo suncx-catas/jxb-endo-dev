@@ -41,7 +41,7 @@ Coconut (*Cocos nucifera* L.) produces one of the largest endosperms in the plan
 
 ## Data Availability
 
-This repository contains only the manuscript and figure files; proteomic/metabolomic data, supplementary materials, and analysis scripts are not in this repository and remain to be deposited. Checked against NCBI on 2026-12-13, accession PRJNA1477953 returned no records in the NCBI BioProject and SRA databases (E-utilities esearch count = 0 in both; esummary returned an error), so it is not publicly retrievable at NCBI as of that date (possibly embargoed/private or erroneous); its data-type attribution is therefore unverified and must not be cited until a public NCBI record is confirmed.
+This repository contains only the manuscript and figure files; proteomic/metabolomic data, supplementary materials, and analysis scripts are not in this repository and remain to be deposited. Verified on 2026-12-13 via the submitter's NCBI Submission Portal account: BioProject PRJNA1477953 ("Transcriptomic profiling of coconut endosperm development across three cultivars reveals decanalization of flavonoid pathway during dwarf cultivar domestication") is the authors' RNA-seq dataset — 27 samples (W5/W6/CK × TP1/TP2/TP3 × three biological replicates; NovaSeq 6000, paired-end 150 bp, ~6 Gb per sample; BioSample SAMN60825199–SAMN60825225; SRA runs SRR39650742–SRR39650768) — currently under embargo (status: to be released) with a scheduled public release date of 2027-12-31, so its absence from public NCBI search until that date is expected.
 
 ## License
 
