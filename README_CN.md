@@ -39,6 +39,10 @@
 - [`hr01-breeding`](https://github.com/suncx-catas/hr01-breeding) — 椰子育种经验指标简化的正向–反向多组学验证框架
 - [`ptm-align`](https://github.com/suncx-catas/ptm-align) — 椰子初生加厚分生组织跨物种功能对齐框架
 
+## 数据获取
+
+本仓库仅含手稿与图文件；蛋白组/代谢组数据、补充材料与分析脚本不在本仓库内，尚待存入。2026-12-13 经 NCBI 核查，登录号 PRJNA1477953 在 NCBI BioProject 与 SRA 数据库均无记录（E-utilities esearch 两库 count 均为 0，esummary 返回错误），截至该日该登录号在 NCBI 不可公开检索（可能处于 embargo/私有状态或登录号有误）；其数据类型归属未核实，在确认公开 NCBI 记录前不得引用。
+
 ## 许可协议
 
 MIT License
